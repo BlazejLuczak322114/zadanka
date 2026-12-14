@@ -1,0 +1,35 @@
+własny pojemnik
+(może być tablica ale nie zachwyca)
+ma mieć własny unique_ptr własnej roboty(nie z biblioteki)
+własne iteratory (przynajmniej 2)
+semnantyka r wartości &&, move
+operator przeniesienia
+konstruktor przenoszący
+strukturę oprzeć na inteligentnym wskaźniku
+zastosować raii i singleton
+
+unique_ptr
+
+Raii - taka technika, kontruktor tworzy, destruktor zwalnia, no memory leaks
+
+wzorzec projektowy singleton
+(cpp how to lock constructor)
+
+operator przeniesienia
+
+wyjątki - o to może być pytanie nawet na inżynierce (mocne)
+można wykorzystać z bazy
+
+2 zadania do zrobienia
+
+i logi też można
+więc na logike logi w singleton
+
+lista własnej roboty?
+
+w końcowym projekcie można wektory ale ma być własna struktura też...
+
+Analiza wypadków drogowych (w ciągu danym czasie doszło tylu i tylu wypadków, tylu ofiar, średnia ilość ofiar etc.)(i np. dane w danym miesiącu)
+Zliczanie kmery 
+
+data science jako ścieżka kariery? would be nice i guess
